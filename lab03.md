@@ -1,3 +1,2 @@
-
-Lab03   boot up an RPi
+Boot up an RPi
 
